@@ -1,0 +1,143 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Main game container */
+.game-container {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+
+    text-align: center;
+
+    width: 100%;
+    max-width: 400px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Main heading */
+h1 {
+    color: #333;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #888;
+    margin-bottom: 25px;
+}
+
+/* Player status */
+#status {
+    color: #5b55d9;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* 3 x 3 game board */
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+/* Individual game cells */
+.cell {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #eef0ff;
+
+    font-size: 45px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.cell:hover {
+    background: #dce0ff;
+    transform: scale(1.04);
+}
+
+/* X color */
+.cell.x {
+    color: #4b65e8;
+}
+
+/* O color */
+.cell.o {
+    color: #ed659c;
+}
+
+/* Winning cells */
+.cell.winner {
+    background: #b8f3ce;
+    color: #167c43;
+}
+
+/* Restart button */
+#restartBtn {
+    background: #6658e8;
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 14px 25px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#restartBtn:hover {
+    background: #4838c7;
+    transform: translateY(-2px);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+
+    .game-container {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .cell {
+        font-size: 35px;
+    }
+
+}
